@@ -10,5 +10,5 @@ clone me with
 git clone https://github.com/tinmarino/abism.wiki.git .
 ```
 
-<img align="center" width=80% src="./images/archi.png">
-<img align="center" width=80% src="./images/abism_clear_magma.png">
+![[./images/archi.png]]
+![](./images/abism_clear_magma.png)
