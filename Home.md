@@ -1,6 +1,6 @@
-Welcome to the abism wiki!
-
-To avoid loading the main repo, temporary images are showed here
+```sh
+py ../Abism/abism.py --gui-geometry 1021x849+207+22  --cmap ocean_r --verbose 1 --gui-sash-root 300 --gui-sash-image 550  --cut-type percent --cut-value 99 --stretch log --image  Galactic_Center_S13_Ks.fits
+```
 
 
 
