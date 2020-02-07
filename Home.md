@@ -10,5 +10,8 @@ clone me with
 git clone https://github.com/tinmarino/abism.wiki.git .
 ```
 
-![Architecture](./images/archi.png)
-![Absim](./images/abism_clear_magma.png)
+# Archi
+![Architecture](./images/abism_v0.907_archi.svg)
+
+# Example
+![Absim](./images/abism_v0.909_binary.png)
